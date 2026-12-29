@@ -1,0 +1,202 @@
+/* ===========================================
+   TWITCH STREAM BLOCK
+   =========================================== */
+.twitch-stream {
+  --twitch-bg: #0e0e10;
+  --twitch-surface: #18181b;
+  --twitch-text: #efeff1;
+  --twitch-text-muted: #adadb8;
+  --twitch-accent: #9146ff;
+  --twitch-live: #eb0400;
+
+  background: var(--twitch-bg);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 8px 0;
+}
+
+.twitch-player {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: var(--twitch-surface);
+}
+
+.twitch-thumbnail {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.twitch-live-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--twitch-live);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 5px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.twitch-offline-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(0,0,0,0.6);
+  color: var(--twitch-text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+.twitch-viewers {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.twitch-viewers svg {
+  color: var(--twitch-live);
+}
+
+.twitch-play-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.twitch-thumbnail:hover .twitch-play-overlay {
+  opacity: 1;
+}
+
+.twitch-logo {
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+}
+
+.twitch-info {
+  padding: 12px;
+}
+
+.twitch-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--twitch-text);
+  line-height: 1.4;
+  margin-bottom: 4px;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.twitch-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.twitch-streamer {
+  font-size: 13px;
+  color: var(--twitch-text-muted);
+  font-weight: 500;
+}
+
+.twitch-streamer:hover {
+  color: var(--twitch-accent);
+}
+
+.twitch-game {
+  font-size: 13px;
+  color: var(--twitch-text-muted);
+}
+
+.twitch-game:hover {
+  color: var(--twitch-accent);
+}
+
+.twitch-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.twitch-action {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--twitch-surface);
+  border: none;
+  border-radius: 4px;
+  color: var(--twitch-text);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.twitch-action:hover {
+  background: rgba(145, 70, 255, 0.3);
+}
+
+.twitch-action svg {
+  flex-shrink: 0;
+}
+
+.twitch-action-primary {
+  background: var(--twitch-accent);
+  color: white;
+}
+
+.twitch-action-primary:hover {
+  background: #7c3aed;
+}
+
+.twitch-action-follow:hover {
+  color: #eb0400;
+}
+
+.twitch-action-follow:hover svg {
+  fill: #eb0400;
+}
+
+/* Icon-only buttons */
+.twitch-action-gift,
+.twitch-action-chat,
+.twitch-action-clip {
+  padding: 6px 8px;
+  margin-left: auto;
+}
+
+.twitch-action-gift:first-of-type {
+  margin-left: auto;
+}
+
+

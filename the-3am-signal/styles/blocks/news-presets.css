@@ -1,0 +1,1129 @@
+/* ===========================================
+   NEWS ARTICLE PUBLICATION PRESETS
+
+   Each preset replicates the authentic layout
+   and visual identity of real publications
+   =========================================== */
+
+/* ===========================================
+   NEW YORK TIMES
+   Italic serif headline ABOVE meta
+   Clean minimalist layout with bottom toolbar
+   =========================================== */
+.news-article-nytimes {
+  --article-accent: #000;
+  --news-bg: #fff;
+  --news-text: #121212;
+  --news-text-muted: #666;
+  --news-surface: #f7f7f7;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .news-article-nytimes {
+  --news-bg: #1a1a1a;
+  --news-text: #e8e8e8;
+  --news-text-muted: #999;
+  --news-surface: #242424;
+  --article-accent: #fff;
+}
+
+.news-article-nytimes .article-hero {
+  order: 0;
+}
+
+.news-article-nytimes .article-headline {
+  order: 1;
+  font-family: 'nyt-cheltenham', Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.02em;
+  font-size: 42px;
+  line-height: 1.1;
+  padding: 20px 20px 0;
+  margin: 0;
+}
+
+.news-article-nytimes .article-author {
+  order: 2;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  color: var(--news-text-muted);
+  padding: 8px 20px 0;
+  margin: 0;
+}
+
+.news-article-nytimes .article-meta {
+  order: 3;
+  border-top: 1px solid var(--article-accent);
+  border-bottom: none;
+  padding: 12px 20px 0;
+  margin-top: 16px;
+  background: transparent;
+}
+
+.news-article-nytimes .article-source {
+  font-family: 'nyt-franklin', -apple-system, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 12px;
+  color: var(--article-accent);
+}
+
+.news-article-nytimes .article-body {
+  order: 4;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  line-height: 1.75;
+  letter-spacing: 0.01em;
+}
+
+.news-article-nytimes .article-actions {
+  order: 5;
+  justify-content: flex-end;
+  gap: 12px;
+  background: transparent;
+  border-top: none;
+  padding-top: 0;
+}
+
+.news-article-nytimes .article-action {
+  border: 1px solid var(--article-accent);
+  border-radius: 4px;
+  font-size: 13px;
+  padding: 6px 14px;
+}
+
+/* ===========================================
+   WALL STREET JOURNAL (replaces WAPO)
+   Category tags, italic serif headline
+   Clean professional layout
+   =========================================== */
+.news-article-wapo {
+  --article-accent: #85714d;
+  --news-bg: #fff;
+  --news-text: #202020;
+  --news-text-muted: #666;
+  --news-surface: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .news-article-wapo {
+  --news-bg: #1a1a1a;
+  --news-text: #e4e4e4;
+  --news-text-muted: #a0a0a0;
+  --news-surface: #242424;
+  --article-accent: #b8a07e;
+}
+
+.news-article-wapo .article-hero {
+  order: 0;
+}
+
+.news-article-wapo .article-meta {
+  order: 1;
+  background: transparent;
+  border-bottom: none;
+  padding: 20px 20px 8px;
+  display: flex;
+  gap: 12px;
+}
+
+.news-article-wapo .article-source {
+  font-family: 'Escrow', Georgia, serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--article-accent);
+  background: transparent;
+  padding: 4px 12px;
+  border: 1px solid var(--article-accent);
+  border-radius: 0;
+  display: inline-block;
+}
+
+.news-article-wapo .article-date {
+  font-size: 12px;
+  color: var(--news-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.news-article-wapo .article-headline {
+  order: 2;
+  font-family: 'Escrow', Georgia, serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 44px;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  padding: 0 20px 12px;
+  margin: 0;
+}
+
+.news-article-wapo .article-author {
+  order: 3;
+  font-family: 'Retina', Georgia, serif;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 0 20px 12px;
+  margin: 0;
+}
+
+.news-article-wapo .article-body {
+  order: 4;
+  font-family: 'Retina', Georgia, 'Times New Roman', serif;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.news-article-wapo .article-actions {
+  order: 5;
+  background: transparent;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  gap: 16px;
+}
+
+/* ===========================================
+   THE ATLANTIC
+   Centered text, category above
+   Classic magazine layout
+   =========================================== */
+.news-article-atlantic {
+  --article-accent: #c4170c;
+  --news-bg: #fff;
+  --news-text: #222;
+  --news-text-muted: #707070;
+  --news-surface: #f9f9f9;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .news-article-atlantic {
+  --news-bg: #1e1e1e;
+  --news-text: #e0e0e0;
+  --news-text-muted: #999;
+  --news-surface: #2a2a2a;
+  --article-accent: #e74c3c;
+}
+
+.news-article-atlantic .article-hero {
+  order: 0;
+}
+
+.news-article-atlantic .article-meta {
+  order: 1;
+  justify-content: center;
+  padding: 20px 20px 4px;
+  border-bottom: none;
+  background: transparent;
+}
+
+.news-article-atlantic .article-source {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 12px;
+  color: var(--article-accent);
+}
+
+.news-article-atlantic .article-headline {
+  order: 2;
+  font-family: 'AGaramondPro', 'Sabon', Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 48px;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  padding: 12px 20px 16px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.news-article-atlantic .article-author {
+  order: 3;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 0 20px 20px;
+  margin: 0;
+}
+
+.news-article-atlantic .article-body {
+  order: 4;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 19px;
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: left;
+  padding: 0 20px 20px;
+}
+
+.news-article-atlantic .article-actions {
+  order: 5;
+  background: transparent;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* ===========================================
+   PEOPLE MAGAZINE
+   Bold sans-serif, casual layout
+   Underlined byline, comment count
+   =========================================== */
+.news-article-people {
+  --article-accent: #00a2e1;
+  --news-bg: #fff;
+  --news-text: #1a1a1a;
+  --news-text-muted: #757575;
+  --news-surface: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .news-article-people {
+  --news-bg: #1a1a1a;
+  --news-text: #f0f0f0;
+  --news-text-muted: #b0b0b0;
+  --news-surface: #2d1e25;
+  --article-accent: #4fc3f7;
+}
+
+.news-article-people .article-hero {
+  order: 0;
+}
+
+.news-article-people .article-headline {
+  order: 1;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  padding: 16px 20px 0;
+  margin: 0;
+}
+
+.news-article-people .article-body {
+  order: 2;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  padding: 12px 20px 0;
+}
+
+.news-article-people .article-author {
+  order: 3;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 16px 20px 0;
+  margin: 0;
+  border-bottom: 2px solid var(--news-text-muted);
+  padding-bottom: 16px;
+}
+
+.news-article-people .article-meta {
+  order: 4;
+  border-bottom: none;
+  background: transparent;
+  padding: 12px 20px;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.news-article-people .article-source {
+  display: none;
+}
+
+.news-article-people .article-date {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.news-article-people .article-actions {
+  order: 5;
+  background: transparent;
+  border-top: none;
+  justify-content: flex-start;
+  gap: 8px;
+  padding-bottom: 20px;
+}
+
+.news-article-people .article-action {
+  background: transparent;
+  color: var(--article-accent);
+  font-weight: 700;
+  font-size: 13px;
+  padding: 0;
+}
+
+.news-article-people .article-action:first-child {
+  color: var(--article-accent);
+}
+
+/* ===========================================
+   TMZ
+   ALL CAPS headline, colored social buttons
+   High energy tabloid layout
+   =========================================== */
+.news-article-tmz {
+  --article-accent: #ffeb3b;
+  --news-bg: #fff;
+  --news-text: #000;
+  --news-text-muted: #666;
+  --news-surface: #f5f5f5;
+  background: #fff;
+  color: #000;
+  border: none;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .news-article-tmz {
+  --news-bg: #fff;
+  --news-text: #000;
+  background: #fff;
+  color: #000;
+}
+
+.news-article-tmz .article-hero {
+  order: 0;
+}
+
+.news-article-tmz .article-meta {
+  order: 1;
+  background: transparent;
+  border-bottom: none;
+  padding: 16px 20px 4px;
+}
+
+.news-article-tmz .article-source {
+  font-size: 13px;
+  font-weight: 400;
+  text-transform: none;
+  color: var(--news-text-muted);
+}
+
+.news-article-tmz .article-headline {
+  order: 2;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 900;
+  font-size: 42px;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  line-height: 1.0;
+  color: #000;
+  text-shadow: none;
+  padding: 0 20px 16px;
+  margin: 0;
+}
+
+.news-article-tmz .article-actions {
+  order: 3;
+  background: transparent;
+  border-top: none;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 12px 20px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.news-article-tmz .article-action {
+  background: #1877f2;
+  color: #fff;
+  border-radius: 4px;
+  font-weight: 700;
+  padding: 8px 16px;
+  font-size: 13px;
+  min-width: 60px;
+  justify-content: center;
+}
+
+.news-article-tmz .article-action:nth-child(1) {
+  background: #1877f2; /* Facebook blue */
+}
+
+.news-article-tmz .article-action:nth-child(2) {
+  background: #000; /* X/Twitter black */
+}
+
+.news-article-tmz .article-action:nth-child(3) {
+  background: #ff0000; /* Comments red */
+}
+
+.news-article-tmz .article-action:hover {
+  opacity: 0.9;
+}
+
+.news-article-tmz .article-author {
+  order: 4;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--news-text-muted);
+  padding: 12px 20px 0;
+  margin: 0;
+}
+
+.news-article-tmz .article-date {
+  font-weight: 700;
+  color: #c00;
+}
+
+.news-article-tmz .article-body {
+  order: 5;
+  padding-top: 12px;
+}
+
+/* ===========================================
+   THE VERGE
+   Purple categories, clean sans-serif
+   Circular icon buttons
+   =========================================== */
+.news-article-verge {
+  --article-accent: #7C3AED;
+  --news-bg: #fff;
+  --news-text: #1a1a1a;
+  --news-text-muted: #737373;
+  --news-surface: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .news-article-verge {
+  --news-bg: #0e0e0e;
+  --news-text: #fafafa;
+  --news-text-muted: #a3a3a3;
+  --news-surface: #1a1a1a;
+  --article-accent: #9F7AEA;
+}
+
+.news-article-verge .article-hero {
+  order: 0;
+}
+
+.news-article-verge .article-meta {
+  order: 1;
+  background: transparent;
+  border-bottom: none;
+  padding: 16px 20px 8px;
+  gap: 16px;
+}
+
+.news-article-verge .article-source {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 12px;
+  color: var(--article-accent);
+  background: transparent;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.news-article-verge .article-source::before {
+  content: '+';
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.news-article-verge .article-headline {
+  order: 2;
+  font-family: __polySans_c60db0, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  padding: 0 20px 12px;
+  margin: 0;
+}
+
+.news-article-verge .article-author {
+  order: 3;
+  font-family: __fKGrotesk_d811e3, -apple-system, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  padding: 0 20px 12px;
+  margin: 0;
+}
+
+.news-article-verge .article-date {
+  font-size: 13px;
+}
+
+.news-article-verge .article-body {
+  order: 4;
+  font-family: __fKGrotesk_d811e3, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  letter-spacing: -0.01em;
+}
+
+.news-article-verge .article-actions {
+  order: 5;
+  background: transparent;
+  border-top: none;
+  gap: 12px;
+}
+
+.news-article-verge .article-action {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.news-article-verge .article-action span {
+  display: none;
+}
+
+/* ===========================================
+   HUFFINGTON POST
+   Centered headline, green comment button
+   Reuters-style source badge
+   =========================================== */
+.news-article-huffpost {
+  --article-accent: #0a8a68;
+  --news-bg: #fff;
+  --news-text: #2d2d2d;
+  --news-text-muted: #666;
+  --news-surface: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .news-article-huffpost {
+  --news-bg: #1a1a1a;
+  --news-text: #e8e8e8;
+  --news-text-muted: #a0a0a0;
+  --news-surface: #1e2d29;
+  --article-accent: #0dbe98;
+}
+
+.news-article-huffpost .article-hero {
+  order: 0;
+}
+
+.news-article-huffpost .article-headline {
+  order: 1;
+  font-family: 'HuffPostSans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  padding: 20px 20px 12px;
+  margin: 0;
+  text-align: center;
+}
+
+.news-article-huffpost .article-body {
+  order: 2;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.news-article-huffpost .article-meta {
+  order: 3;
+  background: transparent;
+  padding: 16px 20px 12px;
+  border-bottom: none;
+  justify-content: center;
+  gap: 12px;
+}
+
+.news-article-huffpost .article-source {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 12px;
+  color: var(--news-text-muted);
+  background: transparent;
+  padding: 0;
+}
+
+.news-article-huffpost .article-author {
+  order: 4;
+  text-align: center;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 0 20px 16px;
+  margin: 0;
+}
+
+.news-article-huffpost .article-actions {
+  order: 5;
+  background: transparent;
+  border-top: none;
+  justify-content: center;
+  gap: 12px;
+}
+
+.news-article-huffpost .article-action {
+  background: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 50px;
+  font-weight: 600;
+  padding: 10px 20px;
+}
+
+.news-article-huffpost .article-action:first-child {
+  background: var(--article-accent);
+  color: #fff;
+  border-color: var(--article-accent);
+}
+
+/* ===========================================
+   NEW YORK POST
+   Red category tag, tabloid energy
+   =========================================== */
+.news-article-nypost {
+  --article-accent: #c00;
+  --news-bg: #fff;
+  --news-text: #1a1a1a;
+  --news-text-muted: #666;
+  --news-surface: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .news-article-nypost {
+  --news-bg: #0d0d0d;
+  --news-text: #f0f0f0;
+  --news-text-muted: #a0a0a0;
+  --news-surface: #1a1a1a;
+  --article-accent: #ff4444;
+}
+
+.news-article-nypost .article-hero {
+  order: 0;
+}
+
+.news-article-nypost .article-meta {
+  order: 1;
+  background: transparent;
+  border-bottom: none;
+  padding: 16px 20px 8px;
+}
+
+.news-article-nypost .article-source {
+  font-family: -apple-system, sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  color: #fff;
+  background: var(--article-accent);
+  padding: 4px 10px;
+  border-radius: 0;
+  display: inline-block;
+  font-style: italic;
+}
+
+.news-article-nypost .article-headline {
+  order: 2;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 900;
+  font-size: 36px;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  padding: 0 20px 12px;
+  margin: 0;
+}
+
+.news-article-nypost .article-author {
+  order: 3;
+  font-weight: 400;
+  font-size: 14px;
+  padding: 0 20px 12px;
+  margin: 0;
+}
+
+.news-article-nypost .article-date {
+  font-size: 13px;
+}
+
+.news-article-nypost .article-body {
+  order: 4;
+}
+
+.news-article-nypost .article-actions {
+  order: 5;
+  background: transparent;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* ===========================================
+   INFOWARS
+   Light theme, category label, print icon
+   =========================================== */
+.news-article-infowars {
+  --article-accent: #ff6600;
+  --news-bg: #f5f5f5;
+  --news-text: #1a1a1a;
+  --news-text-muted: #666;
+  --news-surface: #e8e8e8;
+  background: #f5f5f5;
+  color: #1a1a1a;
+  border: none;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .news-article-infowars {
+  --news-bg: #f5f5f5;
+  --news-text: #1a1a1a;
+  background: #f5f5f5;
+  color: #1a1a1a;
+}
+
+.news-article-infowars .article-hero {
+  order: 0;
+}
+
+.news-article-infowars .article-meta {
+  order: 1;
+  background: transparent;
+  border-bottom: none;
+  padding: 16px 20px 8px;
+}
+
+.news-article-infowars .article-source {
+  font-weight: 700;
+  text-transform: capitalize;
+  font-size: 14px;
+  color: var(--news-text-muted);
+  background: transparent;
+  padding: 0;
+  text-shadow: none;
+}
+
+.news-article-infowars .article-headline {
+  order: 2;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 900;
+  font-size: 42px;
+  text-transform: none;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #000;
+  text-shadow: none;
+  padding: 0 20px 12px;
+  margin: 0;
+}
+
+.news-article-infowars .article-author {
+  order: 3;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--news-text);
+  padding: 0 20px 4px;
+  margin: 0;
+  text-transform: none;
+}
+
+.news-article-infowars .article-date {
+  font-size: 13px;
+  color: var(--news-text-muted);
+}
+
+.news-article-infowars .article-body {
+  order: 4;
+  color: var(--news-text);
+  padding-top: 12px;
+}
+
+.news-article-infowars .article-actions {
+  order: 5;
+  background: transparent;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.news-article-infowars .article-action {
+  color: var(--news-text);
+  font-weight: 700;
+  text-transform: none;
+}
+
+/* ===========================================
+   E! ONLINE
+   Mixed case headline, social sharing
+   =========================================== */
+.news-article-eonline {
+  --article-accent: #000;
+  --news-bg: #fff;
+  --news-text: #1a1a1a;
+  --news-text-muted: #666;
+  --news-surface: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .news-article-eonline {
+  --news-bg: #1a1a1a;
+  --news-text: #f0f0f0;
+  --news-text-muted: #b0b0b0;
+  --news-surface: #2d1e20;
+  --article-accent: #fff;
+}
+
+.news-article-eonline .article-hero {
+  order: 0;
+}
+
+.news-article-eonline .article-headline {
+  order: 1;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  padding: 16px 20px 12px;
+  margin: 0;
+}
+
+.news-article-eonline .article-body {
+  order: 2;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  font-style: italic;
+}
+
+.news-article-eonline .article-author {
+  order: 3;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 16px 20px 4px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.news-article-eonline .article-meta {
+  order: 4;
+  background: transparent;
+  border-bottom: none;
+  padding: 4px 20px 16px;
+}
+
+.news-article-eonline .article-source {
+  display: none;
+}
+
+.news-article-eonline .article-date {
+  font-size: 13px;
+}
+
+.news-article-eonline .article-actions {
+  order: 5;
+  background: transparent;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+.news-article-eonline .article-action svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* ===========================================
+   FOX NEWS
+   Red category badge, author emphasis
+   Social icon row
+   =========================================== */
+.news-article-foxnews {
+  --article-accent: #c00;
+  --news-bg: #fff;
+  --news-text: #1a1a1a;
+  --news-text-muted: #6e6e6e;
+  --news-surface: #f0f4f7;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .news-article-foxnews {
+  --news-bg: #0a0a0a;
+  --news-text: #f0f0f0;
+  --news-text-muted: #b0b0b0;
+  --news-surface: #1a2533;
+  --article-accent: #ff4444;
+}
+
+.news-article-foxnews .article-hero {
+  order: 0;
+}
+
+.news-article-foxnews .article-meta {
+  order: 1;
+  background: transparent;
+  border-bottom: none;
+  padding: 16px 20px 8px;
+}
+
+.news-article-foxnews .article-source {
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: #fff;
+  background: var(--article-accent);
+  padding: 4px 10px;
+  border-radius: 0;
+  display: inline-block;
+}
+
+.news-article-foxnews .article-headline {
+  order: 2;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.2;
+  padding: 0 20px 12px;
+  margin: 0;
+}
+
+.news-article-foxnews .article-body {
+  order: 3;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.news-article-foxnews .article-author {
+  order: 4;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 16px 20px 4px;
+  margin: 0;
+}
+
+.news-article-foxnews .article-date {
+  font-size: 13px;
+}
+
+.news-article-foxnews .article-actions {
+  order: 5;
+  background: transparent;
+  border-top: none;
+  justify-content: center;
+  gap: 8px;
+  padding: 20px;
+}
+
+.news-article-foxnews .article-action {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--article-accent);
+  color: #fff;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+
+.news-article-foxnews .article-action span {
+  display: none;
+}
+
+.news-article-foxnews .article-action:nth-child(2) {
+  background: #000;
+}
+
+.news-article-foxnews .article-action:nth-child(3) {
+  background: #0077b5;
+}
+
+/* ===========================================
+   CNN (not in screenshots, kept for completeness)
+   Breaking news, red accent
+   =========================================== */
+.news-article-cnn {
+  --article-accent: #cc0000;
+  --news-bg: #fff;
+  --news-text: #262626;
+  --news-text-muted: #767676;
+  --news-surface: #f5f5f5;
+}
+
+[data-theme="dark"] .news-article-cnn {
+  --news-bg: #0d0d0d;
+  --news-text: #ededed;
+  --news-text-muted: #a3a3a3;
+  --news-surface: #1a1a1a;
+  --article-accent: #e60000;
+}
+
+.news-article-cnn .article-headline {
+  font-family: 'CNN Sans', Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.news-article-cnn .article-body {
+  font-family: 'CNN Sans', Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.news-article-cnn .article-source {
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  background: var(--article-accent);
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.news-article-cnn .article-meta {
+  background: var(--news-surface);
+  padding: 16px 20px;
+  border-bottom: none;
+}
+
+.news-article-cnn .article-author {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.news-article-cnn .article-date {
+  font-size: 13px;
+}
+
+.news-article-cnn .article-actions {
+  background: var(--article-accent);
+  border-top: none;
+}
+
+.news-article-cnn .article-action {
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.news-article-cnn .article-action:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}

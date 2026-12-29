@@ -1,0 +1,163 @@
+/* ===========================================
+   POPUP / MODAL BLOCK
+   =========================================== */
+.popup-overlay {
+  position: relative;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px 20px;
+  margin: 8px 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+   align-items: center;
+}
+
+.popup-overlay[hidden] {
+  display: none;
+}
+
+.popup-modal {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  max-width: 400px;
+  width: 100%;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.popup-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+}
+
+.popup-close:hover {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.popup-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1c1e21;
+  margin: 0 0 12px;
+}
+
+.popup-content {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.popup-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.popup-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.15s;
+}
+
+.popup-btn-primary {
+  background: #1877f2;
+  color: #fff;
+}
+
+.popup-btn-primary:hover {
+  background: #166fe5;
+}
+
+.popup-btn-secondary {
+  background: #e4e6eb;
+  color: #1c1e21;
+}
+
+.popup-btn-secondary:hover {
+  background: #d8dadf;
+}
+
+/* Cookie consent style */
+.popup-cookie .popup-modal {
+  background: #2d3748;
+  color: #fff;
+}
+
+.popup-cookie .popup-title {
+  color: #fff;
+}
+
+.popup-cookie .popup-content {
+  color: #e2e8f0;
+}
+
+.popup-cookie .popup-btn-primary {
+  background: #48bb78;
+}
+
+.popup-cookie .popup-btn-primary:hover {
+  background: #38a169;
+}
+
+.popup-cookie .popup-btn-secondary {
+  background: transparent;
+  border: 1px solid #4a5568;
+  color: #e2e8f0;
+}
+
+/* Newsletter style */
+.popup-newsletter .popup-modal {
+  text-align: center;
+}
+
+.popup-newsletter .popup-title {
+  font-size: 24px;
+}
+
+.popup-newsletter .popup-actions {
+  justify-content: center;
+}
+
+/* Alert style */
+.popup-alert .popup-modal {
+  border-left: 4px solid #e53e3e;
+}
+
+.popup-alert .popup-title {
+  color: #c53030;
+}
+
+.popup-alert .popup-btn-primary {
+  background: #e53e3e;
+}
+
+.popup-alert .popup-btn-primary:hover {
+  background: #c53030;
+}
+
+/* Custom style - uses inline styles for full customization */
+.popup-custom .popup-close {
+  color: inherit;
+  opacity: 0.7;
+}
+
+.popup-custom .popup-close:hover {
+  opacity: 1;
+  background: rgba(0, 0, 0, 0.1);
+}
+

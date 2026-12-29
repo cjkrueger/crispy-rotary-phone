@@ -1,0 +1,263 @@
+/* ===========================================
+   CHAT MESSAGE BLOCK (iMessage style)
+   =========================================== */
+.chat-message-wrapper {
+  --sms-bg: #000;
+  --sms-incoming: #3a3a3c;
+  --sms-outgoing: #007aff;
+  --sms-text: #fff;
+  --sms-text-muted: #8e8e93;
+
+  background: var(--sms-bg);
+  border-radius: 12px;
+  padding: 12px;
+  margin: 8px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.chat-message {
+  display: flex;
+  gap: 8px;
+  max-width: 80%;
+  margin: 2px 0;
+  align-items: flex-end;
+}
+
+.chat-message.incoming {
+  align-self: flex-start;
+  flex-direction: row;
+}
+
+.chat-message.outgoing {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.message-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  object-fit: cover;
+  background: var(--sms-incoming);
+}
+
+.message-avatar.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--sms-text);
+  text-transform: uppercase;
+}
+
+/* Hide avatar when same sender as previous message */
+.chat-message.hide-avatar .message-avatar {
+  visibility: hidden;
+}
+
+.message-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.chat-message.outgoing .message-content {
+  align-items: flex-end;
+}
+
+.message-sender {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--sms-text-muted);
+  padding-left: 14px;
+  margin-bottom: 1px;
+}
+
+.chat-message.outgoing .message-sender {
+  padding-left: 0;
+  padding-right: 14px;
+}
+
+/* Hide sender name when same as previous */
+.chat-message.hide-sender .message-sender {
+  display: none;
+}
+
+.message-bubble {
+  padding: 8px 12px;
+  border-radius: 18px;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--sms-text);
+  word-wrap: break-word;
+  max-width: 100%;
+}
+
+.chat-message.incoming .message-bubble {
+  background: var(--sms-incoming);
+  border-bottom-left-radius: 4px;
+}
+
+/* iMessage typing indicator: a gray incoming bubble that pops in, with three
+   dots doing the staggered "breathing" wave. Shown in the conversation while
+   the next message is "being typed". */
+.typing-indicator-msg {
+  animation: sms-typing-bubble-in 220ms cubic-bezier(.3, 1.3, .5, 1) both;
+  transform-origin: bottom left;
+}
+.message-bubble.typing-bubble {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 12px 14px;
+  animation: sms-typing-bubble-in 200ms cubic-bezier(.3, 1.3, .5, 1) both;
+  transform-origin: bottom left;
+}
+.typing-bubble .typing-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--sms-text-muted);
+  animation: sms-typing-dot 1.3s infinite ease-in-out;
+}
+.typing-bubble .typing-dot:nth-child(2) { animation-delay: .18s; }
+.typing-bubble .typing-dot:nth-child(3) { animation-delay: .36s; }
+@keyframes sms-typing-bubble-in {
+  from { transform: scale(.4); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+@keyframes sms-typing-dot {
+  0%, 60%, 100% { transform: translateY(0); opacity: .45; }
+  30% { transform: translateY(-5px); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .typing-indicator-msg { animation: none; }
+  .typing-bubble .typing-dot { animation: none; opacity: .7; }
+}
+
+.chat-message.outgoing .message-bubble {
+  background: var(--sms-outgoing);
+  border-bottom-right-radius: 4px;
+}
+
+/* Consecutive messages from same sender - rounded corners */
+.chat-message.incoming.consecutive .message-bubble {
+  border-top-left-radius: 4px;
+}
+
+.chat-message.outgoing.consecutive .message-bubble {
+  border-top-right-radius: 4px;
+}
+
+/* First in a group - restore top corners */
+.chat-message.incoming.first-in-group .message-bubble {
+  border-top-left-radius: 18px;
+}
+
+.chat-message.outgoing.first-in-group .message-bubble {
+  border-top-right-radius: 18px;
+}
+
+/* Last in a group - restore bottom corners */
+.chat-message.incoming.last-in-group .message-bubble {
+  border-bottom-left-radius: 18px;
+}
+
+.chat-message.outgoing.last-in-group .message-bubble {
+  border-bottom-right-radius: 18px;
+}
+
+.message-time {
+  font-size: 12px;
+  color: var(--sms-text-muted);
+  margin-top: 2px;
+  padding: 0 14px;
+}
+
+.chat-message.incoming .message-time {
+  text-align: left;
+}
+
+.chat-message.outgoing .message-time {
+  text-align: right;
+}
+
+.chat-message-wrapper .page-button {
+  margin-top: 12px;
+  background: var(--sms-outgoing);
+  border-radius: 18px;
+  align-self: center;
+}
+
+.chat-message .page-link {
+  color: #5ac8fa;
+}
+
+/* Message input field (iMessage style) */
+.message-input-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  margin-top: 12px;
+  background: var(--sms-bg, #000);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.message-input {
+  flex: 1;
+  height: 36px;
+  padding: 0 14px;
+  font-size: 16px;
+  font-family: inherit;
+  color: var(--sms-text, #fff);
+  background: var(--sms-incoming, #3b3b3d);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  outline: none;
+}
+
+.message-input::placeholder {
+  color: var(--sms-text-muted, #8e8e93);
+}
+
+.message-input:focus {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.message-send-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background: #007aff;
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  flex-shrink: 0;
+}
+
+.message-send-btn:hover {
+  background: #0056b3;
+}
+
+.message-send-btn:active {
+  transform: scale(0.95);
+}
+
+.message-send-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+

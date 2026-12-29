@@ -1,0 +1,177 @@
+/* ===========================================
+   CRAIGSLIST LISTING BLOCK
+   =========================================== */
+.craigslist-listing {
+  --cl-bg: #f6f4ef;
+  --cl-text: #000;
+  --cl-link: #00f;
+  --cl-link-visited: #551a8b;
+  --cl-border: #ccc;
+
+  background: var(--cl-bg);
+  border: 1px solid var(--cl-border);
+  padding: 16px;
+  margin: 8px 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.craigslist-header {
+  font-size: 12px;
+  color: var(--cl-text);
+  margin-bottom: 8px;
+}
+
+.craigslist-category {
+  font-weight: 700;
+}
+
+.craigslist-location {
+  color: #666;
+  margin-left: 4px;
+}
+
+.craigslist-title {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--cl-link);
+  margin: 0 0 8px;
+  cursor: pointer;
+}
+
+.craigslist-title:hover {
+  text-decoration: underline;
+}
+
+.craigslist-price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #090;
+  margin-bottom: 12px;
+}
+
+.craigslist-content {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--cl-text);
+  white-space: pre-wrap;
+}
+
+.craigslist-footer {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--cl-border);
+  font-size: 12px;
+  color: #666;
+  display: flex;
+  gap: 16px;
+}
+
+.craigslist-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--cl-border);
+}
+
+.cl-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  background: transparent;
+  border: 1px solid var(--cl-link);
+  color: var(--cl-link);
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  text-decoration: none;
+}
+
+.cl-action-btn:hover {
+  background: var(--cl-link);
+  color: #fff;
+}
+
+.cl-action-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.cl-action-btn.primary,
+.cl-action-btn.cl-reply {
+  background: var(--cl-link);
+  color: #fff;
+}
+
+.cl-action-btn.primary:hover,
+.cl-action-btn.cl-reply:hover {
+  background: #0000cc;
+}
+
+/* Craigslist Personals Style (Missed Connections / Casual Encounters) */
+.craigslist-personals {
+  --cl-bg: #fff8f0;
+  --cl-border: #e8d4c4;
+  --cl-link: #cc3366;
+  background: var(--cl-bg);
+  border-color: var(--cl-border);
+}
+
+.craigslist-personals .craigslist-header {
+  background: linear-gradient(135deg, #ffccdd 0%, #ffe6ee 100%);
+  margin: -12px -12px 12px -12px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--cl-border);
+}
+
+.craigslist-personals .craigslist-category {
+  color: #993366;
+  text-transform: lowercase;
+  font-style: italic;
+}
+
+.craigslist-personals .craigslist-title {
+  color: var(--cl-link);
+  font-style: italic;
+}
+
+.craigslist-personals .craigslist-price {
+  display: none;
+}
+
+.craigslist-personals .craigslist-content {
+  font-style: italic;
+  color: #444;
+  line-height: 1.7;
+  border-left: 3px solid #ffccdd;
+  padding-left: 12px;
+  margin: 12px 0;
+}
+
+.craigslist-personals .cl-action-btn {
+  border-color: var(--cl-link);
+  color: var(--cl-link);
+}
+
+.craigslist-personals .cl-action-btn:hover {
+  background: var(--cl-link);
+  color: #fff;
+}
+
+.craigslist-personals .cl-action-btn.cl-reply {
+  background: var(--cl-link);
+  color: #fff;
+}
+
+.craigslist-personals .cl-action-btn.cl-reply:hover {
+  background: #aa2255;
+}
+
+.craigslist-personals .craigslist-footer {
+  border-top-color: var(--cl-border);
+  font-style: italic;
+}
+
+

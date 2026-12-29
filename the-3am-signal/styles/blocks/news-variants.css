@@ -1,0 +1,79 @@
+/* ===========================================
+   NEWS ARTICLE FONT STYLE VARIANTS
+   =========================================== */
+
+/* Serif style (default - NYT, WSJ) */
+.news-article-serif .article-headline {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.news-article-serif .article-body {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* Sans-serif style (CNN, BBC) */
+.news-article-sans {
+  --news-bg: #fff;
+}
+
+.news-article-sans .article-headline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 800;
+}
+
+.news-article-sans .article-body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.news-article-sans .article-source {
+  font-weight: 800;
+  font-size: 12px;
+}
+
+/* Tabloid style (bold, dramatic) */
+.news-article-tabloid {
+  --news-bg: #fff;
+}
+
+.news-article-tabloid .article-headline {
+  font-family: Impact, 'Arial Black', sans-serif;
+  font-size: 38px;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  line-height: 1.1;
+}
+
+.news-article-tabloid .article-meta {
+  padding-top: 12px;
+}
+
+.news-article-tabloid .article-source {
+  font-weight: 900;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.news-article-tabloid .article-body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.news-article-tabloid .article-author {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+/* Use CSS variable for accent color */
+.news-article .article-source {
+  color: var(--article-accent, #c00);
+}
+
+.news-article .page-button {
+  background: var(--article-accent, #c00);
+}
+
+

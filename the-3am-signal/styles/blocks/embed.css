@@ -1,0 +1,63 @@
+/* ===========================================
+   EMBED BLOCK
+   =========================================== */
+
+.embed-block {
+  --embed-bg: #1e1e1e;
+  --embed-surface: #252526;
+  --embed-border: #3c3c3c;
+  --embed-text: #d4d4d4;
+  --embed-text-muted: #808080;
+  --embed-accent: #569cd6;
+
+  background: var(--embed-bg);
+  border-radius: 8px;
+  overflow: hidden;
+  min-height: 100px;
+}
+
+.embed-iframe {
+  width: 100%;
+  min-height: 200px;
+  height: auto;
+  border: none;
+  display: block;
+  background: #fff;
+}
+
+.embed-code-preview {
+  padding: 0;
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+}
+
+.embed-code-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--embed-surface);
+  border-bottom: 1px solid var(--embed-border);
+  color: var(--embed-text-muted);
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.embed-code-header svg {
+  color: var(--embed-accent);
+}
+
+.embed-code-content {
+  margin: 0;
+  padding: 16px;
+  background: var(--embed-bg);
+  color: var(--embed-text);
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+

@@ -1,0 +1,146 @@
+/* ===========================================
+   INTERACTIVE BLOCK ACTIONS
+   =========================================== */
+
+/* Base interactive action styles */
+.interactive-action {
+  cursor: pointer;
+  transition: transform 0.1s ease, color 0.15s ease, background-color 0.15s ease;
+  user-select: none;
+}
+
+.interactive-action:hover {
+  transform: scale(1.05);
+}
+
+.interactive-action:active {
+  transform: scale(0.95);
+}
+
+/* Block-level clickable */
+.block-clickable {
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.block-clickable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.block-clickable:active {
+  transform: translateY(0);
+}
+
+/* Social post (Twitter/X) like state */
+.social-post-stats .stat.likes.liked,
+.social-post-stats .stat.likes.interaction-activated {
+  color: #f91880;
+}
+
+.social-post-stats .stat.likes.liked svg,
+.social-post-stats .stat.likes.interaction-activated svg {
+  fill: #f91880;
+}
+
+/* Social post repost state */
+.social-post-stats .stat.reposts.reposted,
+.social-post-stats .stat.reposts.interaction-activated {
+  color: #00ba7c;
+}
+
+.social-post-stats .stat.reposts.reposted svg,
+.social-post-stats .stat.reposts.interaction-activated svg {
+  fill: #00ba7c;
+}
+
+/* Social post reply state */
+.social-post-stats .stat.replies.interaction-activated {
+  color: #5b8def;
+}
+
+/* Forum post (Reddit) upvote state */
+.vote-btn.upvote.upvoted,
+.vote-btn.upvote.interaction-activated {
+  color: #ff4500;
+}
+
+.vote-btn.upvote.upvoted svg,
+.vote-btn.upvote.interaction-activated svg {
+  fill: #ff4500;
+}
+
+/* Forum post downvote state */
+.vote-btn.downvote.downvoted,
+.vote-btn.downvote.interaction-activated {
+  color: #7193ff;
+}
+
+.vote-btn.downvote.downvoted svg,
+.vote-btn.downvote.interaction-activated svg {
+  fill: #7193ff;
+}
+
+/* LinkedIn like state */
+.linkedin-action.liked,
+.linkedin-action.interaction-activated {
+  color: #0a66c2;
+}
+
+/* Facebook like state */
+.fb-action-btn.liked,
+.fb-action-btn:first-child.interaction-activated {
+  color: #1877f2;
+}
+
+/* Nextdoor heart state */
+.nextdoor-action.hearted,
+.nextdoor-action:first-child.interaction-activated {
+  color: #e53e3e;
+}
+
+.nextdoor-action.hearted svg,
+.nextdoor-action:first-child.interaction-activated svg {
+  fill: #e53e3e;
+  stroke: #e53e3e;
+}
+
+/* YouTube play state */
+.youtube-thumbnail.played,
+.youtube-thumbnail.interaction-activated {
+  opacity: 0.7;
+}
+
+.youtube-thumbnail.played .youtube-play-bg,
+.youtube-thumbnail.interaction-activated .youtube-play-bg {
+  fill: #cc0000;
+}
+
+/* Instagram post like state */
+.post-likes.liked,
+.post-likes.interaction-activated {
+  color: #ed4956;
+  font-weight: 600;
+}
+
+/* General activation pulse animation */
+@keyframes action-pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.interaction-activated {
+  animation: action-pulse 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .interaction-activated { animation: none; }
+}
+

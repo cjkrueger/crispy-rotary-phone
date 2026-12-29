@@ -1,0 +1,188 @@
+/* ===========================================
+   LIGHT MODE OVERRIDES
+   =========================================== */
+
+/* Social Post & Thread (Twitter/X) - Light Mode */
+[data-theme="light"] .social-post,
+[data-theme="light"] .social-thread {
+  --social-bg: #ffffff;
+  --social-surface: #f7f9f9;
+  --social-border: #eff3f4;
+  --social-text: #0f1419;
+  --social-text-muted: #536471;
+  --social-accent: #1d9bf0;
+}
+
+/* Instagram Post - Light Mode */
+[data-theme="light"] .instagram-post {
+  --ig-bg: #ffffff;
+  --ig-surface: #fafafa;
+  --ig-border: #dbdbdb;
+  --ig-text: #262626;
+  --ig-text-muted: #8e8e8e;
+}
+
+/* LinkedIn Post - Light Mode */
+[data-theme="light"] .linkedin-post {
+  --li-bg: #ffffff;
+  --li-surface: #ffffff;
+  --li-border: #e0e0e0;
+  --li-text: #000000e6;
+  --li-text-muted: #00000099;
+  --li-accent: #0a66c2;
+}
+
+/* Facebook Post & Event - Light Mode */
+[data-theme="light"] .facebook-post,
+[data-theme="light"] .facebook-event {
+  --fb-bg: #ffffff;
+  --fb-surface: #f0f2f5;
+  --fb-border: #dadde1;
+  --fb-text: #050505;
+  --fb-text-muted: #65676b;
+  --fb-accent: #1877f2;
+}
+
+/* SMS/Chat Conversation - Light Mode */
+[data-theme="light"] .chat-message-wrapper {
+  --sms-bg: #ffffff;
+  --sms-incoming: #e9e9eb;
+  --sms-outgoing: #007aff;
+  --sms-text: #000000;
+  --sms-text-muted: #8e8e93;
+}
+
+[data-theme="light"] .chat-message .message-bubble.incoming {
+  background: #e9e9eb;
+  color: #000;
+}
+
+/* Forum Post (Reddit) - Light Mode */
+[data-theme="light"] .forum-post {
+  --forum-bg: #ffffff;
+  --forum-surface: #f6f7f8;
+  --forum-border: #ccc;
+  --forum-text: #1c1c1c;
+  --forum-text-muted: #787c7e;
+  --forum-accent: #ff4500;
+  --forum-upvote: #ff4500;
+  --forum-downvote: #7193ff;
+}
+
+/* YouTube Video - Light Mode */
+[data-theme="light"] .youtube-video {
+  --yt-bg: #ffffff;
+  --yt-surface: #f9f9f9;
+  --yt-text: #0f0f0f;
+  --yt-text-muted: #606060;
+  --yt-accent: #ff0000;
+}
+
+/* Twitch Stream - Light Mode */
+[data-theme="light"] .twitch-stream {
+  --twitch-bg: #f7f7f8;
+  --twitch-surface: #ffffff;
+  --twitch-text: #0e0e10;
+  --twitch-text-muted: #53535f;
+  --twitch-accent: #9146ff;
+}
+
+/* Polymarket - Light Mode */
+[data-theme="light"] .polymarket-market {
+  --pm-bg: #ffffff;
+  --pm-surface: #f7f8fa;
+  --pm-border: #e4e7eb;
+  --pm-text: #1a1d21;
+  --pm-text-muted: #6b7280;
+  --pm-yes: #16a34a;
+  --pm-no: #dc2626;
+  --pm-accent: #2563eb;
+}
+
+/* Podcast - Light Mode */
+[data-theme="light"] .podcast-block {
+  --podcast-bg: #f4f4f4;
+  --podcast-surface: #ffffff;
+  --podcast-text: #1c1c1e;
+  --podcast-text-muted: #8e8e93;
+  --podcast-border: #e5e5e5;
+}
+
+/* Search Results (Google) - Light Mode */
+[data-theme="light"] .search-results-block {
+  --search-bg: #ffffff;
+  --search-surface: #f1f3f4;
+  --search-border: #dfe1e5;
+  --search-text: #202124;
+  --search-text-muted: #70757a;
+  --search-accent: #1a73e8;
+  --search-link: #1a0dab;
+  --search-url: #202124;
+}
+
+/* Nextdoor Post - Dark Mode Override (already light by default) */
+[data-theme="dark"] .nextdoor-post {
+  --nd-bg: #1a1a1a;
+  --nd-surface: #1a1a1a;
+  --nd-border: #333;
+  --nd-text: #e5e5e5;
+  --nd-text-muted: #999;
+  --nd-accent: #8bc34a;
+}
+
+[data-theme="dark"] .nextdoor-avatar.placeholder {
+  background: #333;
+}
+
+/* News Article - already light by default, add dark mode */
+[data-theme="dark"] .news-article {
+  --news-bg: #1a1a1a;
+  --news-surface: #1a1a1a;
+  --news-text: #e5e5e5;
+  --news-text-muted: #999;
+}
+
+/* Email Message - already light by default, add dark mode */
+[data-theme="dark"] .email-message {
+  --email-bg: #1a1a1a;
+  --email-surface: #222;
+  --email-border: #333;
+  --email-text: #e5e5e5;
+  --email-text-muted: #999;
+  --email-accent: #3b82f6;
+}
+
+/* Sidebar Ad - already light by default, add dark mode */
+[data-theme="dark"] .sidebar-ad {
+  --ad-bg: #1a1a1a;
+  --ad-surface: #222;
+  --ad-border: #333;
+  --ad-text: #e5e5e5;
+  --ad-text-muted: #999;
+}
+
+/* Craigslist Listing - already light by default, add dark mode */
+[data-theme="dark"] .craigslist-listing {
+  --cl-bg: #1a1a1a;
+  --cl-surface: #222;
+  --cl-text: #e5e5e5;
+  --cl-text-muted: #999;
+  --cl-accent: #00a;
+}
+
+[data-theme="dark"] .craigslist-personals {
+  --cl-bg: #1a1a1a;
+  --cl-surface: #222;
+  --cl-text: #e5e5e5;
+  --cl-text-muted: #999;
+}
+
+/* Marketplace Listing - already light by default, add dark mode */
+[data-theme="dark"] .marketplace-listing {
+  --mp-bg: #1a1a1a;
+  --mp-surface: #222;
+  --mp-border: #333;
+  --mp-text: #e5e5e5;
+  --mp-text-muted: #999;
+  --mp-accent: #3b82f6;
+}

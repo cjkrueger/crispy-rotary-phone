@@ -1,0 +1,95 @@
+/* ===========================================
+   EMAIL BLOCK
+   =========================================== */
+.email-message {
+  --email-bg: #f5f5f5;
+  --email-surface: #fff;
+  --email-text: #333;
+  --email-text-muted: #666;
+  --email-border: #ddd;
+  --email-accent: #1a73e8;
+
+  background: var(--email-surface);
+  color: var(--email-text);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  margin: 8px 0;
+  overflow: hidden;
+}
+
+.email-header {
+  padding: 20px;
+  border-bottom: 1px solid var(--email-border);
+}
+
+.email-subject {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  color: var(--email-text);
+}
+
+.email-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.email-from {
+  font-size: 14px;
+  color: var(--email-text);
+}
+
+.email-date {
+  font-size: 12px;
+  color: var(--email-text-muted);
+}
+
+.email-to {
+  font-size: 12px;
+  color: var(--email-text-muted);
+}
+
+.email-body {
+  padding: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.email-message .page-button {
+  margin: 0 20px 20px;
+  background: var(--email-accent);
+}
+
+.email-toolbar {
+  display: flex;
+  gap: 4px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--email-border);
+  background: var(--email-bg);
+}
+
+.email-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  color: var(--email-text-muted);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.email-action:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: var(--email-accent);
+}
+
+.email-action svg {
+  flex-shrink: 0;
+}
+
+

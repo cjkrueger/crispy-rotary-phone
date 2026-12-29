@@ -1,0 +1,132 @@
+/* ===========================================
+   SIDEBAR AD BLOCK
+   =========================================== */
+.sidebar-ad {
+  --ad-bg: #fff;
+  --ad-surface: #f8f9fa;
+  --ad-text: #1a1a1a;
+  --ad-text-muted: #666;
+  --ad-border: #e0e0e0;
+  --ad-accent: #1a73e8;
+
+  background: var(--ad-bg);
+  border: 1px solid var(--ad-border);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 8px 0;
+  position: relative;
+}
+
+.sidebar-ad-banner {
+  max-width: 100%;
+}
+
+.sidebar-ad-square {
+  max-width: 300px;
+}
+
+.sidebar-ad-skyscraper {
+  max-width: 160px;
+}
+
+.ad-sponsor {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--ad-surface);
+  border-bottom: 1px solid var(--ad-border);
+}
+
+.ad-sponsor-logo {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.ad-sponsor-name {
+  font-size: 12px;
+  color: var(--ad-text-muted);
+  font-weight: 500;
+}
+
+.ad-image {
+  width: 100%;
+  background: var(--ad-surface);
+}
+
+.ad-image img {
+  width: 100%;
+  display: block;
+}
+
+.ad-content {
+  padding: 12px;
+}
+
+.ad-headline {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ad-text);
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.ad-description {
+  font-size: 13px;
+  color: var(--ad-text-muted);
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.ad-button {
+  display: inline-block;
+  padding: 8px 16px;
+  background: var(--ad-accent);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+}
+
+.ad-button:hover {
+  opacity: 0.9;
+}
+
+.ad-label {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 2px 6px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Skyscraper layout adjustments */
+.sidebar-ad-skyscraper .ad-content {
+  padding: 10px;
+}
+
+.sidebar-ad-skyscraper .ad-headline {
+  font-size: 14px;
+}
+
+.sidebar-ad-skyscraper .ad-description {
+  font-size: 12px;
+}
+
+.sidebar-ad-skyscraper .ad-button {
+  width: 100%;
+  padding: 10px;
+}
+
+

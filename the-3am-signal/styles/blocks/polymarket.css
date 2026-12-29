@@ -1,0 +1,184 @@
+/* ===========================================
+   POLYMARKET PREDICTION BLOCK
+   =========================================== */
+.polymarket-market {
+  --pm-bg: #131722;
+  --pm-surface: #1e222d;
+  --pm-border: #2a2e3a;
+  --pm-text: #d1d4dc;
+  --pm-text-muted: #787b86;
+  --pm-yes: #26a69a;
+  --pm-no: #ef5350;
+  --pm-accent: #2962ff;
+
+  background: var(--pm-bg);
+  border: 1px solid var(--pm-border);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 8px 0;
+}
+
+.polymarket-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.polymarket-category {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--pm-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.polymarket-logo {
+  color: var(--pm-text-muted);
+}
+
+.polymarket-question {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--pm-text);
+  line-height: 1.4;
+  margin: 0 0 8px 0;
+}
+
+.polymarket-description {
+  font-size: 14px;
+  color: var(--pm-text-muted);
+  line-height: 1.5;
+  margin: 0 0 16px 0;
+  white-space: pre-wrap;
+}
+
+.polymarket-outcomes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.polymarket-outcome {
+  background: var(--pm-surface);
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.polymarket-outcome:hover {
+  background: rgba(41, 98, 255, 0.1);
+}
+
+.outcome-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.outcome-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--pm-text);
+}
+
+.outcome-probability {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.outcome-yes .outcome-probability {
+  color: var(--pm-yes);
+}
+
+.outcome-no .outcome-probability {
+  color: var(--pm-no);
+}
+
+.outcome-bar {
+  height: 6px;
+  background: var(--pm-border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.outcome-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.outcome-yes .outcome-bar-fill {
+  background: var(--pm-yes);
+}
+
+.outcome-no .outcome-bar-fill {
+  background: var(--pm-no);
+}
+
+.polymarket-outcome:not(.outcome-yes):not(.outcome-no) .outcome-probability {
+  color: var(--pm-accent);
+}
+
+.polymarket-outcome:not(.outcome-yes):not(.outcome-no) .outcome-bar-fill {
+  background: var(--pm-accent);
+}
+
+.polymarket-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--pm-text-muted);
+  flex-wrap: wrap;
+}
+
+.polymarket-meta .meta-dot {
+  color: var(--pm-border);
+}
+
+.polymarket-volume,
+.polymarket-comments,
+.polymarket-end-date {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Hover states for interactive outcomes */
+.polymarket-outcome.selected {
+  border: 2px solid var(--pm-accent);
+}
+
+.polymarket-bet-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 14px;
+  background: var(--pm-accent);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  text-decoration: none;
+  margin-left: 8px;
+  flex-shrink: 0;
+}
+
+.polymarket-bet-btn:hover {
+  background: #1e4fcc;
+  transform: scale(1.05);
+}
+
+.outcome-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+

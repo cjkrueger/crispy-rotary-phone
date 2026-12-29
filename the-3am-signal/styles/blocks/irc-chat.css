@@ -1,0 +1,147 @@
+/* ===========================================
+   IRC CHAT BLOCK
+   =========================================== */
+.irc-chat {
+  --irc-bg: #000;
+  --irc-surface: #0a0a0a;
+  --irc-border: #333;
+  --irc-text: #00ff00;
+  --irc-text-muted: #00aa00;
+  --irc-header-bg: #1a1a1a;
+
+  background: var(--irc-bg);
+  border: 1px solid var(--irc-border);
+  border-radius: 4px;
+  font-family: 'Courier New', Consolas, monospace;
+  margin: 8px 0;
+  overflow: hidden;
+}
+
+.irc-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  background: var(--irc-header-bg);
+  border-bottom: 1px solid var(--irc-border);
+}
+
+.irc-channel {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--irc-text);
+}
+
+.irc-topic {
+  font-size: 12px;
+  color: var(--irc-text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.irc-messages {
+  padding: 8px 12px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.irc-message {
+  display: flex;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--irc-text);
+  padding: 2px 0;
+}
+
+.irc-timestamp {
+  color: var(--irc-text-muted);
+  flex-shrink: 0;
+}
+
+.irc-nickname {
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.irc-content {
+  flex: 1;
+  word-wrap: break-word;
+}
+
+.irc-content .mention {
+  color: #ffff00;
+  font-weight: 700;
+}
+
+.irc-content .page-link {
+  color: #00ffff;
+  text-decoration: underline;
+}
+
+.irc-system-message {
+  justify-content: center;
+}
+
+.irc-system-content {
+  color: var(--irc-text-muted);
+  font-style: italic;
+  text-align: center;
+}
+
+.irc-input-container {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-top: 1px solid var(--irc-border);
+  background: var(--irc-surface);
+  gap: 8px;
+}
+
+.irc-input-prompt {
+  color: var(--irc-text-muted);
+  flex-shrink: 0;
+}
+
+.irc-input-field {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: var(--irc-text);
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+}
+
+.irc-input-field::placeholder {
+  color: var(--irc-text-muted);
+  opacity: 0.6;
+}
+
+.irc-send-btn {
+  background: transparent;
+  border: none;
+  color: var(--irc-text);
+  padding: 4px 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.irc-send-btn:hover {
+  background: rgba(0, 255, 0, 0.1);
+}
+
+.irc-chat .page-button {
+  margin: 8px 12px 12px;
+  background: var(--irc-text-muted);
+  color: #000;
+  border-radius: 0;
+  font-family: 'Courier New', Consolas, monospace;
+}
+
+

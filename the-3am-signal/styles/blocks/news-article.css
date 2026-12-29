@@ -1,0 +1,108 @@
+/* ===========================================
+   NEWS ARTICLE BLOCK
+   =========================================== */
+.news-article {
+  --news-bg: #fff;
+  --news-surface: #f5f5f5;
+  --news-text: #111;
+  --news-text-muted: #666;
+  --news-accent: #c00;
+
+  background: var(--news-bg);
+  color: var(--news-text);
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 8px 0;
+}
+
+.article-hero {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: var(--news-surface);
+}
+
+.article-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.article-meta {
+  display: flex;
+  gap: 16px;
+  padding: 16px 20px 8px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.article-source {
+  color: var(--news-accent);
+  font-weight: 700;
+}
+
+.article-date {
+  color: var(--news-text-muted);
+}
+
+.article-headline {
+  margin: 0;
+  padding: 0 20px 16px;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.article-author {
+  margin: 0;
+  padding: 0 20px 20px;
+  font-size: 14px;
+  color: var(--news-text-muted);
+}
+
+.article-body {
+  padding: 0 20px 20px;
+  font-size: 18px;
+  line-height: 1.7;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.news-article .page-button {
+  margin: 0 20px 20px;
+  background: var(--news-accent);
+}
+
+.article-actions {
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 20px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  background: var(--news-surface);
+}
+
+.article-action {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--news-text-muted);
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.article-action:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: var(--news-text);
+}
+
+.article-action svg {
+  flex-shrink: 0;
+}
+
+

@@ -1,0 +1,229 @@
+/* ===========================================
+   STEAM PATCH NOTES BLOCK
+   =========================================== */
+.steam-patch-notes {
+  --steam-bg: #1b2838;
+  --steam-surface: #2a475e;
+  --steam-surface-light: #395670;
+  --steam-text: #c6d4df;
+  --steam-text-muted: #8b929a;
+  --steam-accent: #66c0f4;
+  --steam-accent-dark: #1a9fff;
+  --steam-green: #5c7e10;
+  --steam-border: #2a475e;
+
+  background: var(--steam-bg);
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 8px 0;
+  font-family: "Motiva Sans", Arial, Helvetica, sans-serif;
+}
+
+.steam-banner {
+  width: 100%;
+  height: 150px;
+  overflow: hidden;
+}
+
+.steam-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.steam-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3), transparent);
+  border-bottom: 1px solid var(--steam-border);
+}
+
+.steam-game-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.steam-game-icon.placeholder {
+  background: var(--steam-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--steam-text-muted);
+}
+
+.steam-header-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.steam-game-name {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--steam-text);
+  line-height: 1.2;
+}
+
+.steam-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--steam-text-muted);
+}
+
+.steam-version {
+  background: var(--steam-surface);
+  padding: 2px 8px;
+  border-radius: 2px;
+  color: var(--steam-accent);
+  font-family: monospace;
+}
+
+.steam-date {
+  color: var(--steam-text-muted);
+}
+
+.steam-logo {
+  color: var(--steam-text-muted);
+  opacity: 0.5;
+}
+
+.steam-content {
+  padding: 16px;
+}
+
+.steam-update-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--steam-accent);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.steam-section {
+  margin-bottom: 20px;
+}
+
+.steam-section:last-child {
+  margin-bottom: 0;
+}
+
+.steam-section-title {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--steam-text);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--steam-border);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.steam-change-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steam-change-item {
+  position: relative;
+  padding: 8px 0 8px 20px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--steam-text);
+  border-bottom: 1px solid rgba(42, 71, 94, 0.5);
+}
+
+.steam-change-item:last-child {
+  border-bottom: none;
+}
+
+.steam-change-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 14px;
+  width: 6px;
+  height: 6px;
+  background: var(--steam-accent);
+  border-radius: 50%;
+}
+
+/* Highlight mentions like @keywords */
+.steam-change-item .mention {
+  color: var(--steam-accent);
+}
+
+.steam-actions-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  background: var(--steam-surface);
+  border-top: 1px solid var(--steam-border);
+}
+
+.steam-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: transparent;
+  border: 1px solid var(--steam-border);
+  border-radius: 2px;
+  color: var(--steam-text);
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+  text-decoration: none;
+}
+
+.steam-action:hover {
+  background: var(--steam-surface-light);
+  border-color: var(--steam-accent);
+  color: var(--steam-accent);
+}
+
+.steam-action svg {
+  width: 16px;
+  height: 16px;
+}
+
+.steam-award {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: linear-gradient(135deg, #ffd700, #ff8c00);
+  border: none;
+  border-radius: 2px;
+  color: #1b2838;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+  margin-left: auto;
+}
+
+.steam-award:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(255, 215, 0, 0.4);
+}
+
+.steam-award svg {
+  width: 16px;
+  height: 16px;
+}
+
+

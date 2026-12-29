@@ -1,0 +1,137 @@
+/* ===========================================
+   FACEBOOK POST BLOCK (Network Post)
+   =========================================== */
+.facebook-post {
+  --fb-bg: #242526;
+  --fb-surface: #3a3b3c;
+  --fb-border: #3e4042;
+  --fb-text: #e4e6eb;
+  --fb-text-muted: #b0b3b8;
+  --fb-accent: #2374e1;
+
+  background: var(--fb-bg);
+  border-radius: 8px;
+  margin: 8px 0;
+  overflow: hidden;
+}
+
+.fb-post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+}
+
+.fb-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.fb-avatar.placeholder {
+  background: var(--fb-surface);
+}
+
+.fb-post-author {
+  display: flex;
+  flex-direction: column;
+}
+
+.fb-display-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--fb-text);
+}
+
+.fb-post-meta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--fb-text-muted);
+}
+
+.fb-post-meta svg {
+  opacity: 0.8;
+}
+
+.fb-post-content {
+  padding: 0 16px 12px;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--fb-text);
+  white-space: pre-wrap;
+}
+
+.fb-post-image {
+  width: 100%;
+  background: var(--fb-surface);
+}
+
+.fb-post-image img {
+  width: 100%;
+  display: block;
+}
+
+.fb-post-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  font-size: 15px;
+  color: var(--fb-text-muted);
+  border-bottom: 1px solid var(--fb-border);
+}
+
+.fb-stat {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.fb-stat-right {
+  font-size: 14px;
+}
+
+.fb-post-actions {
+  display: flex;
+  padding: 4px 8px;
+}
+
+.fb-action-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  background: none;
+  border: none;
+  color: var(--fb-text-muted);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.fb-action-btn:hover {
+  background: var(--fb-surface);
+}
+
+.fb-action-btn svg {
+  opacity: 0.9;
+}
+
+.facebook-post .mention,
+.facebook-post .hashtag {
+  color: var(--fb-accent);
+}
+
+.facebook-post .page-button {
+  margin: 12px 16px;
+  background: var(--fb-accent);
+}
+
+

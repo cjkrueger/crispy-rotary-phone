@@ -1,0 +1,137 @@
+/* ===========================================
+   LINKEDIN POST BLOCK
+   =========================================== */
+.linkedin-post {
+  --li-bg: #1b1f23;
+  --li-surface: #1b1f23;
+  --li-border: #38434f;
+  --li-text: #fff;
+  --li-text-muted: #ffffffb3;
+  --li-accent: #0a66c2;
+
+  background: var(--li-surface);
+  border: 1px solid var(--li-border);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 8px 0;
+}
+
+.linkedin-header {
+  display: flex;
+  gap: 12px;
+  padding: 16px 16px 0;
+}
+
+.linkedin-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.linkedin-avatar.placeholder {
+  background: var(--li-border);
+}
+
+.linkedin-author {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.linkedin-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--li-text);
+  line-height: 1.3;
+}
+
+.linkedin-headline {
+  font-size: 12px;
+  color: var(--li-text-muted);
+  line-height: 1.3;
+}
+
+.linkedin-timestamp {
+  font-size: 12px;
+  color: var(--li-text-muted);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.linkedin-content {
+  padding: 12px 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--li-text);
+  white-space: pre-wrap;
+}
+
+.linkedin-reactions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--li-border);
+}
+
+.linkedin-reaction-icons {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.linkedin-reaction-icons svg {
+  margin-left: -4px;
+}
+
+.linkedin-reaction-icons svg:first-child {
+  margin-left: 0;
+}
+
+.linkedin-reaction-count {
+  margin-left: 8px;
+  font-size: 12px;
+  color: var(--li-text-muted);
+}
+
+.linkedin-engagement {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--li-text-muted);
+}
+
+.linkedin-actions {
+  display: flex;
+  justify-content: space-around;
+  padding: 4px 8px;
+}
+
+.linkedin-action {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 8px;
+  background: none;
+  border: none;
+  color: var(--li-text-muted);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+}
+
+.linkedin-action:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--li-text);
+}
+
+.linkedin-action svg {
+  flex-shrink: 0;
+}
+
+

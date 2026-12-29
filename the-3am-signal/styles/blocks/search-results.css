@@ -1,0 +1,239 @@
+/* ===========================================
+   SEARCH RESULTS BLOCK
+   =========================================== */
+
+.search-results-block {
+  --search-bg: #202124;
+  --search-surface: #303134;
+  --search-border: #5f6368;
+  --search-text: #e8eaed;
+  --search-text-muted: #9aa0a6;
+  --search-accent: #8ab4f8;
+  --search-link: #8ab4f8;
+  --search-url: #bdc1c6;
+
+  background: var(--search-bg);
+  font-family: Arial, sans-serif;
+  color: var(--search-text);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 8px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Search header */
+.search-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--search-border);
+}
+
+.search-logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.search-logo svg {
+  height: 30px;
+  width: auto;
+}
+
+.search-input-container {
+  flex: 1;
+  max-width: 692px;
+}
+
+.search-input-wrapper {
+  display: flex;
+  align-items: center;
+  background: var(--search-surface);
+  border-radius: 24px;
+  padding: 0 16px;
+  height: 44px;
+  border: 1px solid var(--search-border);
+}
+
+.search-input-wrapper:focus-within {
+  background: #303134;
+  border-color: var(--search-accent);
+}
+
+.search-input-wrapper svg {
+  width: 20px;
+  height: 20px;
+  color: var(--search-text-muted);
+  flex-shrink: 0;
+}
+
+.search-input-wrapper input {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  color: var(--search-text);
+  font-size: 16px;
+  margin: 0 12px;
+}
+
+.search-input-wrapper input:focus-visible {
+  outline: 2px solid var(--ds-accent, #3b82f6);
+  outline-offset: 2px;
+}
+
+.search-input-wrapper input::placeholder {
+  color: var(--search-text-muted);
+}
+
+.search-input-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-input-icons svg {
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.search-input-icons svg:hover {
+  color: var(--search-text);
+}
+
+/* Search tabs */
+.search-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 24px;
+  border-bottom: 1px solid var(--search-border);
+}
+
+.search-tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 16px;
+  font-size: 13px;
+  color: var(--search-text-muted);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  transition: color 0.2s;
+}
+
+.search-tab:hover {
+  color: var(--search-accent);
+}
+
+.search-tab.active {
+  color: var(--search-accent);
+  border-bottom-color: var(--search-accent);
+}
+
+.search-tab svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Search content area */
+.search-content {
+  padding: 16px 24px;
+}
+
+.search-results-meta {
+  font-size: 14px;
+  color: var(--search-text-muted);
+  margin-bottom: 12px;
+}
+
+/* Did you mean suggestion */
+.search-did-you-mean {
+  font-size: 15px;
+  color: var(--search-text);
+  margin-bottom: 12px;
+}
+
+.search-did-you-mean a {
+  color: #c58af9;
+  font-style: italic;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.search-did-you-mean a:hover {
+  text-decoration: underline;
+}
+
+/* Search results list */
+.search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.search-result {
+  max-width: 600px;
+}
+
+.search-result-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  color: var(--search-url);
+  margin-bottom: 4px;
+}
+
+.search-result-breadcrumb img {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.search-result-breadcrumb span {
+  color: var(--search-text-muted);
+}
+
+.search-result-title {
+  font-size: 20px;
+  color: var(--search-link);
+  cursor: pointer;
+  text-decoration: none;
+  line-height: 1.3;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.search-result-title:hover {
+  text-decoration: underline;
+}
+
+.search-result-description {
+  font-size: 14px;
+  color: var(--search-text-muted);
+  line-height: 1.58;
+}
+
+.search-result-description em {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--search-text);
+}
+
+/* Search result interactions */
+.search-result.clicked .search-result-title,
+.search-result.interaction-activated .search-result-title {
+  color: #9d7cd8;
+}
+
+.search-did-you-mean a.clicked,
+.search-did-you-mean a.interaction-activated {
+  color: #9d7cd8;
+}
+
+

@@ -1,0 +1,128 @@
+/* ===========================================
+   SOCIAL POST IMAGE GRID (Twitter/X style)
+   =========================================== */
+.social-image-grid {
+  margin-top: 12px;
+  border-radius: 16px;
+  overflow: hidden;
+  display: grid;
+  gap: 2px;
+  max-width: 100%;
+  border: none;
+}
+
+.social-image-grid .social-image-item {
+  overflow: hidden;
+  background: #202327;
+  position: relative;
+  border: none;
+  outline: none;
+  padding: 0;
+}
+
+.social-image-grid .social-image-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border: none;
+  outline: none;
+}
+
+/* Single image layout */
+.social-image-grid-1 {
+  grid-template-columns: 1fr;
+}
+
+.social-image-grid-1 .social-image-item {
+  aspect-ratio: 16 / 9;
+  max-height: 400px;
+}
+
+.social-image-grid-1 .social-image-item img {
+  object-fit: contain;
+  background: #000;
+}
+
+/* Two images layout - side by side */
+.social-image-grid-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.social-image-grid-2 .social-image-item {
+  aspect-ratio: 4 / 5;
+}
+
+/* Three images layout - one large on left, two stacked on right */
+.social-image-grid-3 {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.social-image-grid-3 .social-image-item:first-child {
+  grid-row: 1 / 3;
+  aspect-ratio: auto;
+}
+
+.social-image-grid-3 .social-image-item:not(:first-child) {
+  aspect-ratio: 1 / 1;
+}
+
+/* Four images layout - 2x2 grid */
+.social-image-grid-4 {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.social-image-grid-4 .social-image-item {
+  aspect-ratio: 1 / 1;
+}
+
+/* Hover effect */
+.social-image-grid .social-image-item:hover img {
+  opacity: 0.9;
+}
+
+/* Border radius for different positions */
+.social-image-grid-1 .social-image-item {
+  border-radius: 16px;
+  border: none;
+}
+
+.social-image-grid-2 .social-image-item:first-child {
+  border-radius: 16px 0 0 16px;
+}
+
+.social-image-grid-2 .social-image-item:last-child {
+  border-radius: 0 16px 16px 0;
+}
+
+.social-image-grid-3 .social-image-item:first-child {
+  border-radius: 16px 0 0 16px;
+}
+
+.social-image-grid-3 .social-image-item:nth-child(2) {
+  border-radius: 0 16px 0 0;
+}
+
+.social-image-grid-3 .social-image-item:nth-child(3) {
+  border-radius: 0 0 16px 0;
+}
+
+.social-image-grid-4 .social-image-item:nth-child(1) {
+  border-radius: 16px 0 0 0;
+}
+
+.social-image-grid-4 .social-image-item:nth-child(2) {
+  border-radius: 0 16px 0 0;
+}
+
+.social-image-grid-4 .social-image-item:nth-child(3) {
+  border-radius: 0 0 0 16px;
+}
+
+.social-image-grid-4 .social-image-item:nth-child(4) {
+  border-radius: 0 0 16px 0;
+}
+
+
